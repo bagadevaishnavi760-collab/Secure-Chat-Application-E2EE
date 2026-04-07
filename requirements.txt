@@ -1,0 +1,6 @@
+customtkinter
+cryptography
+fastapi
+uvicorn
+websockets
+pywebview
